@@ -5,8 +5,6 @@
 > 首先，你需要知道Mindustry的`数据目录`在哪。按照这个路径就可以找到Mindustry的数据目录：`/storage/emulated/0/Android/data/io.anuke.mindustry/files`
 如果你使用的文件浏览器不支持查看根目录，也就是说你找不到`/storage/emulated/0`这个路径，那么你可以直接从`Android`目录开始找。如果你找不到`data`文件夹，那么就说明你的安卓版本是10以上的，这时候你就需要使用一个叫`shizuku`的工具来解除data文件夹的访问限制。
 当你找到Mindustry的数据目录之后，你就可以把模组放进一个叫做mods的文件夹里了。如果没有的话你可以新建一个mods文件夹。
-
-
 ***
 # 导入模组时的注意事项
 > 1. 模组**不能解压**
